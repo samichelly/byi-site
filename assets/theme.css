@@ -1,0 +1,51 @@
+/*
+  Sabran — jetons de thème.
+  Seul fichier à modifier pour changer l'habillage : couleurs, police, espacements.
+  site.css n'utilise que ces variables, jamais de valeur en dur.
+*/
+:root {
+  /* Couleurs (clair) */
+  --color-bg: #fbfaf6;
+  --color-surface: #f1efe7;
+  --color-text: #1d2b24;
+  --color-text-muted: #4a5a52;
+  --color-accent: #0f5a43;       /* liens, titres */
+  --color-accent-contrast: #ffffff;
+  --color-border: #d6d3c6;
+  --color-focus: #b45309;
+
+  /* Police : pile système, aucun téléchargement */
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-body);
+  --font-size-base: 1.0625rem;
+  --line-height: 1.65;
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.3rem;
+  --font-size-small: 0.9rem;
+
+  /* Espacements */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+
+  /* Mise en page */
+  --content-width: 42rem;
+  --radius: 0.5rem;
+  --border-width: 1px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #121a16;
+    --color-surface: #1b2620;
+    --color-text: #e8ede9;
+    --color-text-muted: #aebbb3;
+    --color-accent: #7fd1b0;
+    --color-accent-contrast: #0b1410;
+    --color-border: #33423a;
+    --color-focus: #fbbf24;
+  }
+}
