@@ -23,7 +23,7 @@
 </div></header>
 <main id="contenu" class="wrap">
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : décembre 2026</p>
+<p class="updated">Dernière mise à jour : 14 décembre 2026</p>
 <p>Cette page décrit les données utilisées par l'application Android Sabran et par ce site. Contact : <a href="mailto:contact@sabran.app">contact@sabran.app</a>.</p>
 
 <h2>En bref</h2>
@@ -46,6 +46,7 @@
 <ul>
 <li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu coches une case, non cochée au départ. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
 <li><strong>Si tu refuses</strong> : rien n'est envoyé et ton plan n'est pas enregistré.</li>
+<li><strong>Session perdue sans accord</strong> : si ta session est perdue alors qu'aucun accord n'est en vigueur, l'application efface les données de l'appareil, puis revient à l'accueil. Même chose si tu refuses l'accord qu'elle te redemande sur un compte plus ancien.</li>
 <li><strong>Ce que garde l'accord</strong> : il est daté, lié à la version du texte que tu as lu, et gardé sur ton téléphone.</li>
 <li><strong>Le retirer</strong> : à tout moment, dans Profil › Compte. Tes données sont alors supprimées de nos serveurs et de ce téléphone, comme pour une suppression de compte.</li>
 </ul>
@@ -72,7 +73,7 @@
 </ul>
 
 <h2>Sauvegarde automatique d'Android</h2>
-<p>La sauvegarde automatique d'Android est active pour Sabran, avec des règles précises. Elle peut copier dans ton compte Google les préférences de l'application, et les restaurer sur un nouveau téléphone. Ces préférences comprennent ta session de connexion. Elle ne copie ni les récitations du Coran, ni les traductions téléchargées, ni l'instantané du widget. Tu peux la désactiver dans les réglages d'Android.</p>
+<p>Sabran est exclue de la sauvegarde automatique d'Android. Ni tes données locales ni ta session ne partent dans la sauvegarde Google de ton téléphone, ni vers un autre téléphone lors d'un transfert. Sur un nouveau téléphone, tu repars d'un nouvel invité.</p>
 
 <h2>Position</h2>
 <p>L'application ne demande ta position que pour les horaires de prière et la Qibla. L'autorisation est facultative : tu peux choisir une ville à la main. Si tu l'accordes, l'application demande une position approximative à l'ouverture et au retour dans l'application. La ville et les coordonnées sont enregistrées dans ton profil.</p>
@@ -82,7 +83,10 @@
 <p>Quand tu écoutes une récitation en ligne, ton téléphone télécharge l'audio depuis des services tiers : everyayah.com et Quran.Foundation (pour cette dernière, la demande passe par notre fonction Supabase, qui ne reçoit que le numéro de sourate et le récitant choisi). Ces services voient l'adresse IP de ton téléphone.</p>
 
 <h2>Suivi des plantages</h2>
-<p>Pour savoir quand l'application plante, nous utilisons Sentry, hébergé en Europe (de.sentry.io). Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Il ne reçoit ni ton nom, ni ton lieu, ni ton identifiant, ni adresse IP, ni ce que tu écris.</p>
+<p>Pour savoir quand l'application plante, nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont envoyés dès le lancement, avant ton accord, parce qu'ils ne contiennent aucune donnée de pratique.</p>
+<p>Sentry ne conserve pas les adresses IP : ce réglage a été activé le 14 décembre 2026.</p>
+<p><strong>Identifiant de l'appareil.</strong> Le composant Android de Sentry peut joindre à un rapport de plantage un identifiant d'installation aléatoire, créé sur ton téléphone. Il n'est lié ni à ton compte ni à toi. Nous n'avons pas pu vérifier sur un appareil s'il est bien joint : par prudence, nous le déclarons.</p>
+<p>Ces rapports ne sont pas liés à ton compte : supprimer ton compte ne les efface pas. Sentry les garde pour une durée limitée, qu'il fixe lui-même.</p>
 
 <h2>Mesure anonyme facultative</h2>
 <p>Elle est éteinte par défaut. Tu peux l'activer dans Profil › Application. Dans ce cas, l'application envoie au plus trois repères (premier lancement, puis entre le 7<sup>e</sup> et le 13<sup>e</sup> jour, puis entre le 30<sup>e</sup> et le 44<sup>e</sup> jour) pour savoir combien de personnes reviennent.</p>
@@ -99,7 +103,7 @@
 
 <h2>Conservation et suppression</h2>
 <p>Un compte invité est gardé tant que l'application se connecte à nos serveurs, ce qu'elle fait quand tu l'ouvres avec une connexion Internet. Après 12 mois sans connexion à nos serveurs, il peut être supprimé automatiquement, avec toutes ses données sur nos serveurs, jamais avant. La suppression automatique est en place ; son exécution régulière démarrera à la sortie de l'application sur Google Play.</p>
-<p>Pour tout supprimer, ouvre l'application : Profil › Compte › Supprimer mon compte. La suppression est définitive. Elle efface les données liées à ta session sur nos serveurs et les données locales qui portent ton identifiant. Marche à suivre complète : <a href="/delete-account.html">supprimer mon compte</a>.</p>
+<p>Pour tout supprimer, ouvre l'application : Profil › Compte › Supprimer mon compte. La suppression est définitive. Elle efface tes données sur nos serveurs, y compris les anciennes lignes d'archive qui t'étaient liées, puis les préférences de ton téléphone, ton accord compris. Seuls restent la langue, le thème, les chiffres, le format d'heure et les réglages de lecture. Marche à suivre complète : <a href="/delete-account.html">supprimer mon compte</a>.</p>
 <p>Si tu désinstalles l'application sans supprimer ton compte, les données restent sur nos serveurs jusqu'à la suppression automatique, qui ne peut pas avoir lieu avant 12 mois après la dernière connexion de l'application. Une session invitée n'a pas d'e-mail : sans l'identifiant du compte (Profil › Compte), nous ne pouvons pas la retrouver. Supprime ton compte avant de désinstaller.</p>
 
 <h2>Tes droits</h2>

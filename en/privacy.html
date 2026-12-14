@@ -23,7 +23,7 @@
 </div></header>
 <main id="contenu" class="wrap">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: December 2026</p>
+<p class="updated">Last updated: 14 December 2026</p>
 <p>This page describes the data used by the Sabran Android app and by this website. Contact: <a href="mailto:contact@sabran.app">contact@sabran.app</a>.</p>
 
 <h2>In short</h2>
@@ -46,6 +46,7 @@
 <ul>
 <li><strong>Where and when</strong>: at the end of setup, on your plan page, you tick a box that is unticked by default. Before that, nothing is sent: what you enter stays on your phone.</li>
 <li><strong>If you decline</strong>: nothing is sent and your plan is not saved.</li>
+<li><strong>Session lost without consent</strong>: if your session is lost while no consent is in force, the app erases the data on the device, then returns to the welcome screen. The same happens if you decline the consent it asks for again on an older account.</li>
 <li><strong>What the consent records</strong>: it is dated, tied to the version of the text you read, and kept on your phone.</li>
 <li><strong>Withdrawing it</strong>: at any time, in Profile › Account. Your data is then deleted from our servers and from this phone, as with an account deletion.</li>
 </ul>
@@ -72,7 +73,7 @@
 </ul>
 
 <h2>Android automatic backup</h2>
-<p>Android automatic backup is on for Sabran, with specific rules. It can copy the app's preferences to your Google account and restore them on a new phone. These preferences include your sign-in session. It does not copy Quran recitations, downloaded translations or the widget snapshot. You can turn it off in Android's settings.</p>
+<p>Sabran is excluded from Android automatic backup. Neither your local data nor your session goes into your phone's Google backup, or to another phone during a transfer. On a new phone, you start again as a new guest.</p>
 
 <h2>Location</h2>
 <p>The app asks for your location only for prayer times and the Qibla. The permission is optional: you can pick a city by hand. If you grant it, the app requests an approximate position when it opens and when you come back to it. The city and coordinates are saved in your profile.</p>
@@ -82,7 +83,10 @@
 <p>When you listen to a recitation online, your phone downloads the audio from third-party services: everyayah.com and Quran.Foundation (for the latter, the request goes through our Supabase function, which only receives the surah number and the chosen reciter). These services see your phone's IP address.</p>
 
 <h2>Crash reporting</h2>
-<p>To know when the app crashes, we use Sentry, hosted in Europe (de.sentry.io). It receives errors only: the error type, the app version, the Android model and version. It does not receive your name, your location, your identifier, an IP address or anything you type.</p>
+<p>To know when the app crashes, we use Sentry, hosted in Europe (de.sentry.io), which works on our behalf. It receives errors only: the error type, the app version, the Android model and version. Reports are sent without your name, your account, your location or anything you type. They are sent from launch, before your consent, because they contain no worship data.</p>
+<p>Sentry does not keep IP addresses: this setting was turned on on 14 December 2026.</p>
+<p><strong>Device identifier.</strong> Sentry's Android component can attach to a crash report a random installation identifier, created on your phone. It is linked neither to your account nor to you. We have not been able to check on a device whether it is attached: to be safe, we declare it.</p>
+<p>These reports are not linked to your account: deleting your account does not erase them. Sentry keeps them for a limited time, which it sets itself.</p>
 
 <h2>Optional anonymous measurement</h2>
 <p>It is off by default. You can turn it on in Profile › Application. If you do, the app sends at most three checkpoints (first launch, then between day 7 and day 13, then between day 30 and day 44) to find out how many people come back.</p>
@@ -99,7 +103,7 @@
 
 <h2>Retention and deletion</h2>
 <p>A guest account is kept as long as the app connects to our servers, which it does when you open it with an internet connection. After 12 months without any connection to our servers, it may be deleted automatically, along with all its data on our servers, and never before. Automatic deletion is in place; its regular run will start when the app is released on Google Play.</p>
-<p>To delete everything, open the app: Profile › Account › Delete my account. Deletion is final. It erases the data tied to your session on our servers and the local data that carries your identifier. Full steps: <a href="/en/delete-account.html">delete my account</a>.</p>
+<p>To delete everything, open the app: Profile › Account › Delete my account. Deletion is final. It erases your data on our servers, including the old archive rows that were tied to you, then your phone's preferences, your consent included. Only the language, theme, digits, time format and reading settings remain. Full steps: <a href="/en/delete-account.html">delete my account</a>.</p>
 <p>If you uninstall the app without deleting your account, the data stays on our servers until automatic deletion, which cannot happen before 12 months after the app's last connection. A guest session has no email: without the account ID (Profile › Account), we cannot find it. Delete your account before uninstalling.</p>
 
 <h2>Your rights</h2>
