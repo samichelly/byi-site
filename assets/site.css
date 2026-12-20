@@ -1,7 +1,7 @@
 /* Mise en page. Aucune valeur en dur : tout vient de theme.css. */
 *, *::before, *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--header-offset); }
 
 body {
   margin: 0;
@@ -32,11 +32,15 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .skip:focus { top: var(--space-2); }
 
-/* En-tête */
-.site-header { border-bottom: var(--border-width) solid var(--color-border); }
+/* En-tête fixe : reste en haut au défilement */
+.site-header {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--color-bg);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
 .site-header .wrap {
   display: flex; flex-wrap: wrap; align-items: center;
-  gap: var(--space-2) var(--space-4); padding-top: var(--space-3); padding-bottom: var(--space-3);
+  gap: var(--space-2) var(--space-4); padding-top: var(--space-2); padding-bottom: var(--space-2);
 }
 .brand { font-weight: 700; font-size: 1.25rem; color: var(--color-accent); text-decoration: none; }
 .site-header nav { flex: 1 1 auto; }
@@ -45,9 +49,38 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header nav a { color: var(--color-text); text-decoration: none; padding: var(--space-1) 0; display: inline-block; }
 .site-header nav a:hover { color: var(--color-accent); text-decoration: underline; }
 .site-header nav a[aria-current="page"] { color: var(--color-accent); font-weight: 600; text-decoration: underline; }
+.header-tools { display: flex; align-items: center; gap: var(--space-2); }
 .lang { font-size: var(--font-size-small); margin: 0; }
 .lang a, .lang span { padding: var(--space-1) var(--space-2); border: var(--border-width) solid var(--color-border); border-radius: var(--radius); display: inline-block; text-decoration: none; }
 .lang span { background: var(--color-surface); font-weight: 600; }
+
+/* Interrupteur clair / sombre (caché sans JavaScript) */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.25rem; height: 2.25rem; padding: 0; cursor: pointer;
+  color: var(--color-text); background: transparent;
+  border: var(--border-width) solid var(--color-border); border-radius: 50%;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--color-accent); background: var(--color-surface); }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
+.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
+
+/* Deux rangées : marque et outils, puis le menu ; sur petit écran le menu défile sur une ligne */
+.brand { order: 1; }
+.header-tools { order: 2; margin-left: auto; }
+.site-header nav { order: 3; flex-basis: 100%; }
+@media (max-width: 40rem) {
+  .site-header .wrap { gap: var(--space-1) var(--space-3); }
+  .site-header nav {
+    overflow-x: auto; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+  .site-header nav::-webkit-scrollbar { display: none; }
+  .site-header ul { flex-wrap: nowrap; white-space: nowrap; }
+}
 
 /* Contenu */
 main { padding-bottom: var(--space-5); }
