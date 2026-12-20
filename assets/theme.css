@@ -2,17 +2,28 @@
   Sabran — jetons de thème.
   Seul fichier à modifier pour changer l'habillage : couleurs, police, espacements.
   site.css n'utilise que ces variables, jamais de valeur en dur.
+
+  Couleurs : thème par défaut de l'application, « Encre et laiton »
+  (tokens_encre_laiton.json du dépôt de l'app). Même valeur, même rôle :
+  fond = bgPrimary, surface = surfaceSubtle, texte = textPrimary,
+  texte secondaire = textSecondary, liens et titres = accentText
+  (le laiton lisible en petit texte), filets = borderSubtle.
+
+  Ton : celui du téléphone par défaut ; l'interrupteur de l'en-tête
+  (theme.js) pose data-theme="light" ou "dark" sur <html> et le garde.
 */
 :root {
+  color-scheme: light;
+
   /* Couleurs (clair) */
-  --color-bg: #fbfaf6;
-  --color-surface: #f1efe7;
-  --color-text: #1d2b24;
-  --color-text-muted: #4a5a52;
-  --color-accent: #0f5a43;       /* liens, titres */
-  --color-accent-contrast: #ffffff;
-  --color-border: #d6d3c6;
-  --color-focus: #b45309;
+  --color-bg: #f5efe0;
+  --color-surface: #ede5d2;
+  --color-text: #1e2233;
+  --color-text-muted: #52576a;
+  --color-accent: #8a500b;       /* liens, titres */
+  --color-accent-contrast: #fbf8f1;
+  --color-border: #ddd3bc;
+  --color-focus: #bf4f0a;
 
   /* Police : pile système, aucun téléchargement */
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -35,17 +46,31 @@
   --content-width: 42rem;
   --radius: 0.5rem;
   --border-width: 1px;
+  --header-offset: 6.5rem;       /* place laissée sous l'en-tête fixe pour les ancres */
 }
 
+/* Sombre : jeu « Encre et laiton » sombre (aubergine). */
 @media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg: #121a16;
-    --color-surface: #1b2620;
-    --color-text: #e8ede9;
-    --color-text-muted: #aebbb3;
-    --color-accent: #7fd1b0;
-    --color-accent-contrast: #0b1410;
-    --color-border: #33423a;
-    --color-focus: #fbbf24;
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: #1c171f;
+    --color-surface: #302a35;
+    --color-text: #f4ecda;
+    --color-text-muted: #beb9ae;
+    --color-accent: #dda754;
+    --color-accent-contrast: #1c171f;
+    --color-border: #3a3340;
+    --color-focus: #e5cc6a;
   }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #1c171f;
+  --color-surface: #302a35;
+  --color-text: #f4ecda;
+  --color-text-muted: #beb9ae;
+  --color-accent: #dda754;
+  --color-accent-contrast: #1c171f;
+  --color-border: #3a3340;
+  --color-focus: #e5cc6a;
 }
