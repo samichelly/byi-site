@@ -109,5 +109,5 @@
 body:has(.home) .site-header .wrap, body:has(.home) .site-footer .wrap { max-width: 68rem; }
 /* صَبرًا : aligné comme le texte qui l'entoure, pas à droite */
 .hero .sabr { text-align: left; }
-.closing .sabr { text-align: center; }
-.hero-visual .bloom { left: -4%; }
+.closing .sabr { text-align: center; margin: 0 auto; }
+.hero-visual .bloom { left: -4%; width: 32%; max-width: 10.4rem; }
