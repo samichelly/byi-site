@@ -18,24 +18,35 @@
 <meta property="og:description" content="Les données que Sabran enregistre, où elles sont stockées, combien de temps, et comment les supprimer.">
 <meta property="og:url" content="https://sabran.app/privacy.html">
 <meta property="og:locale" content="fr_FR">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/theme.css">
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/theme.js"></script>
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/theme.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=2">
+<link rel="preload" href="/assets/fonts/bricolage-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/theme.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="/">Sabran</a>
-<nav aria-label="Navigation principale"><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
-<div class="header-tools"><p class="lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true">Français</span> <a href="/en/privacy.html" hreflang="en" lang="en">English</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
-</div></header>
-<main id="contenu" class="wrap">
+<header class="site-header"><div class="wrap"><div class="bar">
+<a class="brand" href="/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=2#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<nav class="site-nav" id="menu" aria-label="Navigation principale"><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
+<div class="header-tools"><p class="lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true" aria-label="Français">FR</span><a href="/en/privacy.html" hreflang="en" lang="en" aria-label="English">EN</a></p>
+<button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+<button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path class="l1" d="M4 8.5h16"/><path class="l2" d="M4 15.5h16"/></svg></button></div>
+</div></div></header>
+<main id="contenu">
+<div class="page-head"><div class="wrap">
+<p class="eyebrow">Légal</p>
 <h1>Politique de confidentialité</h1>
 <p class="updated">Dernière mise à jour : 14 décembre 2026</p>
+</div></div>
+<div class="wrap page-body with-toc">
+<details class="toc"><summary>Sommaire</summary><ol><li><a href="#en-bref">En bref</a></li><li><a href="#qui-peut-utiliser-sabran">Qui peut utiliser Sabran</a></li><li><a href="#session-invitee">Session invitée</a></li><li><a href="#ton-accord">Ton accord</a></li><li><a href="#donnees-enregistrees-sur-nos-serveurs">Données enregistrées sur nos serveurs</a></li><li><a href="#donnees-gardees-sur-ton-telephone-seulement">Données gardées sur ton téléphone seulement</a></li><li><a href="#sauvegarde-automatique-d-android">Sauvegarde automatique d'Android</a></li><li><a href="#position">Position</a></li><li><a href="#audio-du-coran">Audio du Coran</a></li><li><a href="#suivi-des-plantages">Suivi des plantages</a></li><li><a href="#mesure-anonyme-facultative">Mesure anonyme facultative</a></li><li><a href="#ce-que-nous-n-utilisons-pas">Ce que nous n'utilisons pas</a></li><li><a href="#hebergement">Hébergement</a></li><li><a href="#conservation-et-suppression">Conservation et suppression</a></li><li><a href="#tes-droits">Tes droits</a></li><li><a href="#ce-site">Ce site</a></li><li><a href="#modifications">Modifications</a></li></ol></details>
+<div class="prose">
 <p>Cette page décrit les données utilisées par l'application Android Sabran et par ce site. Contact : <a href="mailto:contact@sabran.app">contact@sabran.app</a>.</p>
 
-<h2>En bref</h2>
+<h2 id="en-bref">En bref</h2>
 <ul>
 <li>Tu utilises Sabran en invité. Pas d'e-mail, pas de mot de passe.</li>
 <li>Rien n'est envoyé à nos serveurs avant ton accord, que tu donnes en fin d'accueil, sur la page de ton plan.</li>
@@ -44,13 +55,13 @@
 <li>Tu peux tout supprimer depuis l'application.</li>
 </ul>
 
-<h2>Qui peut utiliser Sabran</h2>
+<h2 id="qui-peut-utiliser-sabran">Qui peut utiliser Sabran</h2>
 <p>Sabran s'adresse aux personnes de 18 ans et plus.</p>
 
-<h2>Session invitée</h2>
+<h2 id="session-invitee">Session invitée</h2>
 <p>Au premier lancement, l'application te propose une session invitée. Supabase crée un identifiant aléatoire pour cette session. Il ne contient ni ton nom ni ton e-mail.</p>
 
-<h2>Ton accord</h2>
+<h2 id="ton-accord">Ton accord</h2>
 <p>Ton suivi dit ta pratique religieuse, et les jours d'indisposition sont une donnée de santé. La loi les range parmi les données sensibles (RGPD, art. 9). Nous ne les gardons sur nos serveurs qu'avec ton consentement explicite.</p>
 <ul>
 <li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu coches une case, non cochée au départ. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
@@ -60,7 +71,7 @@
 <li><strong>Le retirer</strong> : à tout moment, dans Profil › Compte. Tes données sont alors supprimées de nos serveurs et de ce téléphone, comme pour une suppression de compte.</li>
 </ul>
 
-<h2>Données enregistrées sur nos serveurs</h2>
+<h2 id="donnees-enregistrees-sur-nos-serveurs">Données enregistrées sur nos serveurs</h2>
 <ul>
 <li><strong>Profil</strong> : le prénom ou pseudo que tu saisis, ton genre si tu le renseignes, tes préférences de pratique (par exemple ta régularité de prière déclarée à l'accueil et tes habitudes de lecture du Coran). Elles servent à construire ton plan de départ.</li>
 <li><strong>Suivi</strong> : statuts de prière, prières surérogatoires, jeûnes et rattrapages, objectifs de ton plan, journal du soir, périodes d'indisposition (usage féminin). Ces jours sont une donnée de santé : ils sont enregistrés avec ton compte, comme le reste de tes prières.</li>
@@ -70,7 +81,7 @@
 </ul>
 <p>C'est toi qui saisis ces informations, et tu choisis ce que tu renseignes. Nous les utilisons seulement pour faire fonctionner l'application.</p>
 
-<h2>Données gardées sur ton téléphone seulement</h2>
+<h2 id="donnees-gardees-sur-ton-telephone-seulement">Données gardées sur ton téléphone seulement</h2>
 <ul>
 <li>Langue, thème et rappels.</li>
 <li>Le texte « pourquoi » d'un engagement (200 caractères au plus). Il n'est jamais envoyé au serveur.</li>
@@ -81,41 +92,41 @@
 <li>Les rappels programmés par le téléphone. Aucun serveur de notifications n'intervient.</li>
 </ul>
 
-<h2>Sauvegarde automatique d'Android</h2>
+<h2 id="sauvegarde-automatique-d-android">Sauvegarde automatique d'Android</h2>
 <p>Sabran est exclue de la sauvegarde automatique d'Android. Ni tes données locales ni ta session ne partent dans la sauvegarde Google de ton téléphone, ni vers un autre téléphone lors d'un transfert. Sur un nouveau téléphone, tu repars d'un nouvel invité.</p>
 
-<h2>Position</h2>
+<h2 id="position">Position</h2>
 <p>L'application ne demande ta position que pour les horaires de prière et la Qibla. L'autorisation est facultative : tu peux choisir une ville à la main. Si tu l'accordes, l'application demande une position approximative à l'ouverture et au retour dans l'application. La ville et les coordonnées sont enregistrées dans ton profil.</p>
 <p>Le nom de la ville est obtenu avec le service de géocodage fourni par Android. Nous ne contrôlons pas ce service.</p>
 
-<h2>Audio du Coran</h2>
+<h2 id="audio-du-coran">Audio du Coran</h2>
 <p>Quand tu écoutes une récitation en ligne, ton téléphone télécharge l'audio depuis des services tiers : everyayah.com et Quran.Foundation (pour cette dernière, la demande passe par notre fonction Supabase, qui ne reçoit que le numéro de sourate et le récitant choisi). Ces services voient l'adresse IP de ton téléphone.</p>
 
-<h2>Suivi des plantages</h2>
+<h2 id="suivi-des-plantages">Suivi des plantages</h2>
 <p>Pour savoir quand l'application plante, nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont envoyés dès le lancement, avant ton accord, parce qu'ils ne contiennent aucune donnée de pratique.</p>
 <p>Sentry ne conserve pas les adresses IP : ce réglage a été activé le 14 décembre 2026.</p>
 <p><strong>Identifiant de l'appareil.</strong> Le composant Android de Sentry peut joindre à un rapport de plantage un identifiant d'installation aléatoire, créé sur ton téléphone. Il n'est lié ni à ton compte ni à toi. Nous n'avons pas pu vérifier sur un appareil s'il est bien joint : par prudence, nous le déclarons.</p>
 <p>Ces rapports ne sont pas liés à ton compte : supprimer ton compte ne les efface pas. Sentry les garde pour une durée limitée, qu'il fixe lui-même.</p>
 
-<h2>Mesure anonyme facultative</h2>
+<h2 id="mesure-anonyme-facultative">Mesure anonyme facultative</h2>
 <p>Elle est éteinte par défaut. Tu peux l'activer dans Profil › Application. Dans ce cas, l'application envoie au plus trois repères (premier lancement, puis entre le 7<sup>e</sup> et le 13<sup>e</sup> jour, puis entre le 30<sup>e</sup> et le 44<sup>e</sup> jour) pour savoir combien de personnes reviennent.</p>
 <p>Chaque envoi contient un code aléatoire créé sur ton téléphone, la semaine du premier lancement, le repère, la version de l'application et le jour de réception. Rien sur ta pratique, ta langue ou ton lieu. Le code n'est lié ni à ta session ni à tes données. Supabase voit ton adresse IP lors de l'envoi, mais elle n'est pas conservée dans cette table.</p>
 <p>Ces repères sont supprimés 13 mois après leur réception. Ce délai ne concerne qu'eux : il est différent des 12 mois d'inactivité d'un compte invité (voir plus bas), parce que ces repères ne sont liés à aucun compte.</p>
 <p>Base légale : ton consentement. Tu peux éteindre la mesure à tout moment : l'envoi s'arrête et le code est effacé de ton téléphone. Un code déjà envoyé ne peut plus être rattaché à toi.</p>
 
-<h2>Ce que nous n'utilisons pas</h2>
+<h2 id="ce-que-nous-n-utilisons-pas">Ce que nous n'utilisons pas</h2>
 <p>Pas de publicité. Pas d'outil de mesure d'audience ou de suivi tiers dans l'application : seuls Sentry, pour les plantages, et notre mesure anonyme facultative décrite plus haut. Pas de revente de données.</p>
 
-<h2>Hébergement</h2>
+<h2 id="hebergement">Hébergement</h2>
 <p>Les données de session, de profil et de suivi sont hébergées chez <a href="https://supabase.com">Supabase</a>, en Europe, dans la région France (eu-west-3, Paris). Chaque utilisateur n'accède qu'à ses propres données, grâce à des règles d'accès appliquées côté serveur.</p>
 <p>Le projet est sur l'offre gratuite de Supabase. D'après la documentation de Supabase, cette offre n'inclut pas de sauvegardes automatiques de la base : quand tu supprimes ton compte, tes données sont effacées de la base, sans copie de sauvegarde automatique gardée par Supabase.</p>
 
-<h2>Conservation et suppression</h2>
+<h2 id="conservation-et-suppression">Conservation et suppression</h2>
 <p>Un compte invité est gardé tant que l'application se connecte à nos serveurs, ce qu'elle fait quand tu l'ouvres avec une connexion Internet. Après 12 mois sans connexion à nos serveurs, il peut être supprimé automatiquement, avec toutes ses données sur nos serveurs, jamais avant. La suppression automatique est en place ; son exécution régulière démarrera à la sortie de l'application sur Google Play.</p>
 <p>Pour tout supprimer, ouvre l'application : Profil › Compte › Supprimer mon compte. La suppression est définitive. Elle efface tes données sur nos serveurs, y compris les anciennes lignes d'archive qui t'étaient liées, puis les préférences de ton téléphone, ton accord compris. Seuls restent la langue, le thème, les chiffres, le format d'heure et les réglages de lecture. Marche à suivre complète : <a href="/delete-account.html">supprimer mon compte</a>.</p>
 <p>Si tu désinstalles l'application sans supprimer ton compte, les données restent sur nos serveurs jusqu'à la suppression automatique, qui ne peut pas avoir lieu avant 12 mois après la dernière connexion de l'application. Une session invitée n'a pas d'e-mail : sans l'identifiant du compte (Profil › Compte), nous ne pouvons pas la retrouver. Supprime ton compte avant de désinstaller.</p>
 
-<h2>Tes droits</h2>
+<h2 id="tes-droits">Tes droits</h2>
 <ul>
 <li><strong>Accès et rectification</strong> : depuis les écrans Profil et Paramètres.</li>
 <li><strong>Suppression</strong> : depuis l'application, comme indiqué plus haut.</li>
@@ -124,15 +135,21 @@
 </ul>
 <p>Si tu nous écris, nous utilisons ton message et ton adresse seulement pour te répondre.</p>
 
-<h2>Ce site</h2>
+<h2 id="ce-site">Ce site</h2>
 <p>Ce site n'utilise ni cookie, ni outil de mesure d'audience, ni police ou script externe. Son hébergeur peut enregistrer des journaux techniques, comme toute requête web.</p>
 
-<h2>Modifications</h2>
+<h2 id="modifications">Modifications</h2>
 <p>Cette politique peut évoluer. La date de mise à jour en haut de page changera en conséquence.</p>
+</div>
+</div>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav aria-label="Pied de page"><ul><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/privacy.html" aria-current="page">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/legal.html">Mentions légales</a></li></ul></nav>
-<p>Sabran · <a href="mailto:contact@sabran.app">contact@sabran.app</a></p>
+<div class="about"><a class="brand" href="/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=2#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<p>Ce que tu plantes aujourd’hui grandit avec le temps.</p>
+<p><a href="mailto:contact@sabran.app">contact@sabran.app</a></p></div>
+<div><h2>L’app</h2><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li></ul></div>
+<div><h2>Aide</h2><ul><li><a href="/contact.html">Contact</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li></ul></div>
+<div><h2>Légal</h2><ul><li><a href="/privacy.html" aria-current="page">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/legal.html">Mentions légales</a></li></ul></div>
 </div></footer>
 </body>
 </html>

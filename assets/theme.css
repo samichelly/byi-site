@@ -1,13 +1,14 @@
 /*
   Sabran — jetons de thème.
-  Seul fichier à modifier pour changer l'habillage : couleurs, police, espacements.
-  site.css n'utilise que ces variables, jamais de valeur en dur.
+  Seul fichier à modifier pour changer l'habillage : couleurs, polices, espacements.
+  site.css n'utilise que ces variables, jamais de couleur en dur.
 
   Couleurs : thème par défaut de l'application, « Encre et laiton »
   (tokens_encre_laiton.json du dépôt de l'app). Même valeur, même rôle :
   fond = bgPrimary, surface = surfaceSubtle, texte = textPrimary,
   texte secondaire = textSecondary, liens et titres = accentText
   (le laiton lisible en petit texte), filets = borderSubtle.
+  Polices : celles de l'application, servies par le site (aucun service externe).
 
   Ton : celui du téléphone par défaut ; l'interrupteur de l'en-tête
   (theme.js) pose data-theme="light" ou "dark" sur <html> et le garde.
@@ -18,21 +19,38 @@
   /* Couleurs (clair) */
   --color-bg: #f5efe0;
   --color-surface: #ede5d2;
+  --color-card: #fbf7ee;
   --color-text: #1e2233;
   --color-text-muted: #52576a;
-  --color-accent: #8a500b;       /* liens, titres */
+  --color-accent: #8a500b;       /* liens, petits titres */
   --color-accent-contrast: #fbf8f1;
   --color-border: #ddd3bc;
   --color-focus: #bf4f0a;
+  --color-brass: #bf8933;        /* décor seulement, jamais du texte */
+  --color-bar: rgba(251, 247, 238, 0.82);
+  --color-glow: rgba(233, 190, 110, 0.42);
+  --color-glow-soft: rgba(233, 190, 110, 0.18);
 
-  /* Police : pile système, aucun téléchargement */
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-heading: var(--font-body);
+  /* Bloc encre : sombre dans les deux tons */
+  --ink-bg: #1e2233;
+  --ink-text: #f4ecda;
+  --ink-muted: #c3bfb6;
+  --ink-accent: #dda754;
+  --ink-border: rgba(244, 236, 218, 0.14);
+
+  /* Tuile du logo : toujours crème, comme l'icône de l'app */
+  --tile-bg: #f5efe0;
+  --tile-ink: #1c1f2b;
+
+  --shadow-1: 0 1px 2px rgba(30, 34, 51, 0.05), 0 10px 30px -18px rgba(30, 34, 51, 0.28);
+  --shadow-2: 0 2px 4px rgba(30, 34, 51, 0.06), 0 40px 70px -34px rgba(30, 34, 51, 0.5);
+
+  /* Polices */
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Bricolage Grotesque", var(--font-body);
   --font-size-base: 1.0625rem;
-  --line-height: 1.65;
-  --font-size-h1: 2rem;
-  --font-size-h2: 1.3rem;
   --font-size-small: 0.9rem;
+  --line-height: 1.68;
 
   /* Espacements */
   --space-1: 0.25rem;
@@ -41,12 +59,15 @@
   --space-4: 1.5rem;
   --space-5: 2.5rem;
   --space-6: 4rem;
+  --space-7: 6.5rem;
 
   /* Mise en page */
-  --content-width: 42rem;
-  --radius: 0.5rem;
-  --border-width: 1px;
-  --header-offset: 6.5rem;       /* place laissée sous l'en-tête fixe pour les ancres */
+  --page-width: 70rem;
+  --reading-width: 43rem;
+  --radius: 0.75rem;
+  --radius-card: 1.5rem;
+  --radius-panel: 2rem;
+  --header-offset: 6rem;         /* place laissée sous l'en-tête fixe pour les ancres */
 }
 
 /* Sombre : jeu « Encre et laiton » sombre (aubergine). */
@@ -55,22 +76,36 @@
     color-scheme: dark;
     --color-bg: #1c171f;
     --color-surface: #302a35;
+    --color-card: #26212a;
     --color-text: #f4ecda;
     --color-text-muted: #beb9ae;
     --color-accent: #dda754;
     --color-accent-contrast: #1c171f;
     --color-border: #3a3340;
     --color-focus: #e5cc6a;
+    --color-bar: rgba(38, 33, 42, 0.8);
+    --color-glow: rgba(221, 167, 84, 0.2);
+    --color-glow-soft: rgba(221, 167, 84, 0.08);
+    --ink-bg: #2b2530;
+    --shadow-1: 0 10px 30px -18px rgba(0, 0, 0, 0.7);
+    --shadow-2: 0 40px 70px -34px rgba(0, 0, 0, 0.9);
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --color-bg: #1c171f;
   --color-surface: #302a35;
+  --color-card: #26212a;
   --color-text: #f4ecda;
   --color-text-muted: #beb9ae;
   --color-accent: #dda754;
   --color-accent-contrast: #1c171f;
   --color-border: #3a3340;
   --color-focus: #e5cc6a;
+  --color-bar: rgba(38, 33, 42, 0.8);
+  --color-glow: rgba(221, 167, 84, 0.2);
+  --color-glow-soft: rgba(221, 167, 84, 0.08);
+  --ink-bg: #2b2530;
+  --shadow-1: 0 10px 30px -18px rgba(0, 0, 0, 0.7);
+  --shadow-2: 0 40px 70px -34px rgba(0, 0, 0, 0.9);
 }
