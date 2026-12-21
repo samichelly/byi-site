@@ -1,0 +1,113 @@
+/*
+  Accueil (index.html et en/index.html) seulement.
+  Les pages de confidentialité, conditions et suppression gardent site.css seul.
+  Style de la future interface de l'app : titres en Bricolage Grotesque,
+  cartes arrondies, laiton, صَبرًا en Amiri.
+*/
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 500; font-display: swap; src: url("/assets/fonts/bricolage-medium.woff") format("woff"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bricolage-semibold.woff") format("woff"); }
+@font-face { font-family: "Amiri Sabran"; font-weight: 400; font-display: swap; src: url("/assets/fonts/amiri-sabran.woff") format("woff"); }
+
+.home {
+  --home-width: 68rem;
+  --font-display: "Bricolage Grotesque", var(--font-body);
+  --radius-card: 1.25rem;
+  --brass: #b9782a;
+  --brass-soft: #d9b77f;
+  --brass-deep: #94591a;
+  --ink: var(--color-text);
+  --glow: rgba(233, 190, 110, 0.38);
+  --card: #fbf7ee;
+  --shadow: 0 1px 2px rgba(30, 34, 51, 0.06), 0 12px 32px -18px rgba(30, 34, 51, 0.25);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .home { --card: #26212a; --glow: rgba(221, 167, 84, 0.16); --shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.6); }
+}
+:root[data-theme="dark"] .home { --card: #26212a; --glow: rgba(221, 167, 84, 0.16); --shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.6); }
+
+.home .wrap { max-width: var(--home-width); }
+.home h1, .home h2, .home h3 { font-family: var(--font-display); color: var(--ink); letter-spacing: -0.01em; }
+.home h2 { font-size: clamp(1.6rem, 3.2vw, 2.25rem); font-weight: 600; margin: 0 0 var(--space-3); }
+.home h3 { font-size: 1.2rem; font-weight: 600; margin: 0 0 var(--space-2); }
+.home section { padding: var(--space-6) 0; }
+.home .eyebrow { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent); margin-bottom: var(--space-2); }
+.home .muted { color: var(--color-text-muted); }
+
+/* Haut de page : une lueur chaude, comme l'en-tête d'Aujourd'hui. */
+.hero { position: relative; overflow: hidden; padding: var(--space-5) 0 var(--space-6); }
+.hero::before {
+  content: ""; position: absolute; inset: -30% -10% auto -10%; height: 90%;
+  background: radial-gradient(60% 70% at 30% 0%, var(--glow), transparent 70%);
+  pointer-events: none;
+}
+.hero .wrap { position: relative; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-5); align-items: center; }
+.hero .sabr { font-family: "Amiri Sabran", serif; font-size: clamp(3rem, 7vw, 4.5rem); line-height: 1.2; color: var(--color-accent); margin: 0; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4rem); font-weight: 600; margin: var(--space-1) 0 var(--space-3); color: var(--ink); }
+.hero .tagline { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.35; margin: 0 0 var(--space-3); }
+.hero .lead { font-size: 1.1rem; color: var(--color-text-muted); max-width: 32rem; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: center; margin-top: var(--space-4); }
+.pill { display: inline-flex; align-items: center; gap: 0.6rem; border-radius: 999px; padding: 0.8rem 1.4rem; font-weight: 600; text-decoration: none; }
+.pill-dark { background: var(--ink); color: var(--color-bg); }
+.pill-line { border: 1.5px solid var(--color-border); color: var(--ink); }
+.pill-line:hover { border-color: var(--color-accent); }
+.pill small { font-weight: 500; opacity: 0.8; }
+
+.hero-visual { position: relative; display: flex; justify-content: center; align-items: flex-end; min-height: 30rem; }
+.hero-visual .bloom { position: absolute; left: 2%; top: 0; width: 42%; max-width: 12rem; }
+.shot { border-radius: 1.6rem; box-shadow: var(--shadow); border: 1px solid var(--color-border); display: block; width: 100%; height: auto; background: var(--card); }
+.hero-visual .shot { width: min(17rem, 70%); margin-left: 22%; }
+
+/* Les moments de la journée */
+.moments { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); align-items: center; }
+.moment-line { list-style: none; padding: 0; margin: var(--space-4) 0 0; display: grid; grid-template-columns: repeat(4, 1fr); position: relative; }
+.moment-line::before { content: ""; position: absolute; top: 0.45rem; left: 12%; right: 12%; height: 1.5px; background: var(--color-border); }
+.moment-line li { text-align: center; margin: 0; position: relative; font-weight: 700; }
+.moment-line li::before { content: ""; display: block; width: 0.9rem; height: 0.9rem; margin: 0 auto var(--space-2); border-radius: 50%; border: 2px solid var(--ink); background: var(--color-bg); }
+.moment-line li.now::before { background: var(--brass); border-color: var(--brass); box-shadow: 0 0 0 5px var(--glow); }
+.moment-line span { display: block; font-weight: 400; font-size: 0.85rem; color: var(--color-text-muted); }
+.moments .shot { max-width: 18rem; margin: 0 auto; }
+
+/* Ce que contient l'app */
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); margin-top: var(--space-4); }
+.card { background: var(--card); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: var(--space-4); box-shadow: var(--shadow); }
+.card p { margin: 0; color: var(--color-text-muted); }
+.card svg { width: 1.9rem; height: 1.9rem; color: var(--color-accent); margin-bottom: var(--space-3); }
+
+/* Galerie : défile sous le doigt */
+.gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(12rem, 15rem); gap: var(--space-4); overflow-x: auto; padding: var(--space-3) var(--space-3) var(--space-4); scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.gallery figure { margin: 0; scroll-snap-align: start; }
+.gallery figcaption { margin-top: var(--space-2); font-weight: 600; text-align: center; }
+.gallery figcaption span { display: block; font-weight: 400; font-size: 0.9rem; color: var(--color-text-muted); }
+
+/* Ce que tu notes reste à toi */
+.promise { background: var(--card); border: 1px solid var(--color-border); border-radius: calc(var(--radius-card) * 1.4); padding: var(--space-5); display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--space-5); box-shadow: var(--shadow); }
+.promise ul { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-3); }
+.promise li { margin: 0; padding-left: 1.8rem; position: relative; }
+.promise li::before { content: ""; position: absolute; left: 0; top: 0.35rem; width: 1rem; height: 1rem; border-radius: 50%; border: 2px solid var(--brass); }
+.promise li strong { display: block; }
+
+.closing { text-align: center; }
+.closing .sabr { font-family: "Amiri Sabran", serif; font-size: 3rem; color: var(--color-accent); margin: 0; }
+.closing p { max-width: 36rem; margin-left: auto; margin-right: auto; }
+
+@media (max-width: 52rem) {
+  .hero .wrap, .moments, .promise { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 0; margin-top: var(--space-3); }
+  .hero-visual .bloom { width: 30%; }
+  .features { grid-template-columns: 1fr; }
+  .home section { padding: var(--space-5) 0; }
+}
+@media (min-width: 52.01rem) and (max-width: 64rem) {
+  .features { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bloom .petal { transform-box: view-box; animation: open 1.2s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes open { from { opacity: 0; transform: rotate(var(--r)) scale(.4); } to { opacity: 1; transform: rotate(var(--r)) scale(1); } }
+}
+.bloom .petal { transform: rotate(var(--r)); }
+/* En-tête et pied à la largeur de l'accueil */
+body:has(.home) .site-header .wrap, body:has(.home) .site-footer .wrap { max-width: 68rem; }
+/* صَبرًا : aligné comme le texte qui l'entoure, pas à droite */
+.hero .sabr { text-align: left; }
+.closing .sabr { text-align: center; }
+.hero-visual .bloom { left: -4%; }
