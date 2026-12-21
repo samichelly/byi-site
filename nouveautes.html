@@ -18,48 +18,56 @@
 <meta property="og:description" content="Ce qui change dans l’app Sabran.">
 <meta property="og:url" content="https://sabran.app/nouveautes.html">
 <meta property="og:locale" content="fr_FR">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/theme.css">
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/home.css">
-<link rel="preload" href="/assets/fonts/bricolage-semibold.woff" as="font" type="font/woff" crossorigin>
-<script src="/assets/theme.js"></script>
+<link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/theme.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="preload" href="/assets/fonts/bricolage-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/theme.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="/">Sabran</a>
-<nav aria-label="Navigation principale"><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html" aria-current="page">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
-<div class="header-tools"><p class="lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true">Français</span> <a href="/en/whats-new.html" hreflang="en" lang="en">English</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
-</div></header>
-<main id="contenu" class="home page">
-<section>
-<div class="wrap">
-<p class="eyebrow">Sabran</p>
+<header class="site-header"><div class="wrap"><div class="bar">
+<a class="brand" href="/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<nav class="site-nav" id="menu" aria-label="Navigation principale"><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html" aria-current="page">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
+<div class="header-tools"><p class="lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true" aria-label="Français">FR</span><a href="/en/whats-new.html" hreflang="en" lang="en" aria-label="English">EN</a></p>
+<button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+<button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path class="l1" d="M4 8.5h16"/><path class="l2" d="M4 15.5h16"/></svg></button></div>
+</div></div></header>
+<main id="contenu">
+<div class="page-head"><div class="wrap">
+<p class="eyebrow">L’app</p>
 <h1>Nouveautés</h1>
-<p class="muted">Ce qui change dans l’app, version après version.</p>
-<article class="card release">
-<p class="tag">Prochaine version</p>
-<h2>Améliorations</h2>
+<p class="lead">Ce qui change dans l’app, version après version.</p>
+</div></div>
+<div class="wrap page-body">
+<!-- Une entrée par version, trois lignes au plus, la plus récente en premier. -->
+<ol class="releases narrow">
+<li><article class="card release">
+<header><h2>Version 1.54.11</h2><span class="tag">À venir</span><time datetime="2026-12">Décembre 2026</time></header>
 <ul>
-<li>Dou’a : l’accueil s’ouvre sur quatre grandes cartes, Prière, Par moment, Invocations coraniques et Mes listes.</li>
-<li>Dou’a : partout, chaque nom se lit d’abord dans ta langue, puis en arabe.</li>
-<li>Dou’a : 154 noms plus clairs. « Avant une décision » devient « Prière de consultation (istikhāra) ».</li>
-<li>Dou’a : le texte à réciter est séparé du récit du hadith, avec sa traduction relue.</li>
+<li>Dou’a : corrections dans les textes, les noms et les sources.</li>
+<li>Dou’a : la page d’accueil a été légèrement revue.</li>
+<li>Textes de l’app relus et petites corrections d’affichage.</li>
 </ul>
-<h2>Corrections</h2>
+</article></li>
+<li><article class="card release">
+<header><h2>Version 1.54.6</h2><span class="tag">Test fermé</span><time datetime="2026-12">Décembre 2026</time></header>
 <ul>
-<li>À la fin de la première configuration, « Lire quelques versets maintenant » ouvre l’onglet Coran.</li>
-<li>Sur l’écran de bienvenue, « Invocations » ne se coupe plus sur deux lignes, sur les petits écrans ou avec un texte agrandi.</li>
-<li>Les textes de l’app sont relus, en français et en anglais.</li>
+<li>Première version envoyée à Google Play, pour un petit groupe de testeurs.</li>
 </ul>
-</article>
+</article></li>
+</ol>
 </div>
-</section>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav aria-label="Pied de page"><ul><li><a href="/nouveautes.html" aria-current="page">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/privacy.html">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/legal.html">Mentions légales</a></li></ul></nav>
-<p>Sabran · <a href="mailto:contact@sabran.app">contact@sabran.app</a></p>
+<div class="about"><a class="brand" href="/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<p>Ce que tu plantes aujourd’hui grandit avec le temps.</p>
+<p><a href="mailto:contact@sabran.app">contact@sabran.app</a></p></div>
+<div><h2>L’app</h2><ul><li><a href="/">Accueil</a></li><li><a href="/nouveautes.html" aria-current="page">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li></ul></div>
+<div><h2>Aide</h2><ul><li><a href="/contact.html">Contact</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li></ul></div>
+<div><h2>Légal</h2><ul><li><a href="/privacy.html">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/legal.html">Mentions légales</a></li></ul></div>
 </div></footer>
 </body>
 </html>

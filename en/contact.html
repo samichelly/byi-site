@@ -18,22 +18,32 @@
 <meta property="og:description" content="Write to the Sabran team: questions, an app problem, a request about your data.">
 <meta property="og:url" content="https://sabran.app/en/contact.html">
 <meta property="og:locale" content="en_US">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/theme.css">
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/theme.js"></script>
+<link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/theme.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="preload" href="/assets/fonts/bricolage-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/theme.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Skip to content</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="/en/">Sabran</a>
-<nav aria-label="Main navigation"><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/contact.html" aria-current="page">Contact</a></li></ul></nav>
-<div class="header-tools"><p class="lang" role="group" aria-label="Language"><span lang="en" aria-current="true">English</span> <a href="/contact.html" hreflang="fr" lang="fr">Français</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Dark theme" title="Dark theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
-</div></header>
-<main id="contenu" class="wrap">
+<header class="site-header"><div class="wrap"><div class="bar">
+<a class="brand" href="/en/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<nav class="site-nav" id="menu" aria-label="Main navigation"><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/contact.html" aria-current="page">Contact</a></li></ul></nav>
+<div class="header-tools"><p class="lang" role="group" aria-label="Language"><a href="/contact.html" hreflang="fr" lang="fr" aria-label="Français">FR</a><span lang="en" aria-current="true" aria-label="English">EN</span></p>
+<button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="Dark theme" title="Dark theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+<button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path class="l1" d="M4 8.5h16"/><path class="l2" d="M4 15.5h16"/></svg></button></div>
+</div></div></header>
+<main id="contenu">
+<div class="page-head"><div class="wrap">
+<p class="eyebrow">Help</p>
 <h1>Contact</h1>
 <p class="lead">Write to us at <a href="mailto:contact@sabran.app">contact@sabran.app</a>.</p>
-<h2>What to write about</h2>
+</div></div>
+<div class="wrap page-body">
+<div class="prose card">
+<h2 id="what-to-write-about">What to write about</h2>
 <ul>
 <li>A question about the app.</li>
 <li>A problem you ran into. Include the app version, your phone model and what you were doing.</li>
@@ -41,10 +51,16 @@
 <li>An account deletion. See <a href="/en/delete-account.html">delete my account</a>: from the app, it is immediate.</li>
 </ul>
 <p>We use your address only to reply.</p>
+</div>
+</div>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav aria-label="Footer"><ul><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/privacy.html">Privacy</a></li><li><a href="/en/terms.html">Terms</a></li><li><a href="/en/delete-account.html">Delete my account</a></li><li><a href="/en/contact.html" aria-current="page">Contact</a></li><li><a href="/en/legal.html">Legal notice</a></li></ul></nav>
-<p>Sabran · <a href="mailto:contact@sabran.app">contact@sabran.app</a></p>
+<div class="about"><a class="brand" href="/en/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<p>What you plant today grows with time.</p>
+<p><a href="mailto:contact@sabran.app">contact@sabran.app</a></p></div>
+<div><h2>The app</h2><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li></ul></div>
+<div><h2>Help</h2><ul><li><a href="/en/contact.html" aria-current="page">Contact</a></li><li><a href="/en/delete-account.html">Delete my account</a></li></ul></div>
+<div><h2>Legal</h2><ul><li><a href="/en/privacy.html">Privacy</a></li><li><a href="/en/terms.html">Terms</a></li><li><a href="/en/legal.html">Legal notice</a></li></ul></div>
 </div></footer>
 </body>
 </html>

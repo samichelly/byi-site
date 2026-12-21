@@ -18,24 +18,34 @@
 <meta property="og:description" content="How to delete your Sabran account and related data, from the app or by email.">
 <meta property="og:url" content="https://sabran.app/en/delete-account.html">
 <meta property="og:locale" content="en_US">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/theme.css">
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/theme.js"></script>
+<link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/theme.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="preload" href="/assets/fonts/bricolage-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/theme.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Skip to content</a>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="/en/">Sabran</a>
-<nav aria-label="Main navigation"><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/contact.html">Contact</a></li></ul></nav>
-<div class="header-tools"><p class="lang" role="group" aria-label="Language"><span lang="en" aria-current="true">English</span> <a href="/delete-account.html" hreflang="fr" lang="fr">Français</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Dark theme" title="Dark theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
-</div></header>
-<main id="contenu" class="wrap">
+<header class="site-header"><div class="wrap"><div class="bar">
+<a class="brand" href="/en/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<nav class="site-nav" id="menu" aria-label="Main navigation"><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/contact.html">Contact</a></li></ul></nav>
+<div class="header-tools"><p class="lang" role="group" aria-label="Language"><a href="/delete-account.html" hreflang="fr" lang="fr" aria-label="Français">FR</a><span lang="en" aria-current="true" aria-label="English">EN</span></p>
+<button type="button" class="icon-button theme-toggle" aria-pressed="false" aria-label="Dark theme" title="Dark theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button>
+<button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path class="l1" d="M4 8.5h16"/><path class="l2" d="M4 15.5h16"/></svg></button></div>
+</div></div></header>
+<main id="contenu">
+<div class="page-head"><div class="wrap">
+<p class="eyebrow">Help</p>
 <h1>Delete my Sabran account</h1>
 <p class="updated">Last updated: 14 December 2026</p>
+</div></div>
+<div class="wrap page-body">
+<div class="prose card">
 <p><strong>Sabran</strong> (Android app, <code>app.sabran</code>) lets you delete your account and the data tied to it, at any time.</p>
 
-<h2>From the app (fastest)</h2>
+<h2 id="from-the-app-fastest">From the app (fastest)</h2>
 <ol>
 <li>Open Sabran and tap the profile icon at the top of the screen.</li>
 <li>In “My profile”, open the <strong>Account</strong> tab.</li>
@@ -43,17 +53,17 @@
 </ol>
 <p>Deletion is immediate and cannot be undone. If the app shows “Unable to delete the account right now”, try again with an internet connection, or write to us.</p>
 
-<h2>Without the app (uninstalled or unavailable)</h2>
+<h2 id="without-the-app-uninstalled-or-unavailable">Without the app (uninstalled or unavailable)</h2>
 <p>Email <a href="mailto:contact@sabran.app">contact@sabran.app</a> with the subject “Delete my Sabran account”. Include the <strong>account ID</strong> if you have it (shown in the app, Profile › Account; tap it to copy). Without it we cannot find a guest account: it has no email or name linking it to you. We reply within 7 days and delete within 30 days at most.</p>
 
-<h2>What is deleted</h2>
+<h2 id="what-is-deleted">What is deleted</h2>
 <ul>
 <li>On our servers: your profile (first name, gender, city and coordinates), prayers, fasts, indisposition days, journal, plan and goals, Quran sessions, tasbih, settings, and the identifier of your guest session. The old archive rows tied to you are erased too.</li>
 <li>On your phone: the app erases all preferences when you delete, your consent included. Only the language, theme, digits, time format and reading settings remain.</li>
 <li>If your session cannot be found (for example offline), Profile offers “Erase this phone’s data”: this erases the phone only. For anything left on our servers, write to us. If your session is lost while no consent is in force, the app erases the device's data by itself.</li>
 </ul>
 
-<h2>What is kept</h2>
+<h2 id="what-is-kept">What is kept</h2>
 <ul>
 <li><strong>Anonymous measurement</strong>, only if you turned it on: a random code, the week of first launch, the checkpoint and the app version. It is linked neither to your account nor to you, and is deleted after 13 months.</li>
 <li>The project is on Supabase's free plan, which according to its documentation does not include automatic database backups: we know of no backup copy of your data after deletion.</li>
@@ -61,14 +71,20 @@
 <li><strong>Crash reports</strong>: if the app crashed, a technical report (error type, app version, Android model and version) may have been sent to Sentry, in Europe. It is not linked to your account, and Sentry does not keep the IP address. Deleting your account does not erase it: Sentry keeps it for a limited time, which it sets itself. A random installation identifier, linked neither to your account nor to you, may be attached.</li>
 </ul>
 
-<h2>Inactive guest account</h2>
+<h2 id="inactive-guest-account">Inactive guest account</h2>
 <p>A guest account with no connection to our servers for 12 months may be deleted automatically, with all its data, and never before. Automatic deletion is in place; its regular run will start when the app is released on Google Play.</p>
 
 <p>Contact: <a href="mailto:contact@sabran.app">contact@sabran.app</a>. More details: <a href="/en/privacy.html">privacy policy</a>.</p>
+</div>
+</div>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav aria-label="Footer"><ul><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li><li><a href="/en/privacy.html">Privacy</a></li><li><a href="/en/terms.html">Terms</a></li><li><a href="/en/delete-account.html" aria-current="page">Delete my account</a></li><li><a href="/en/contact.html">Contact</a></li><li><a href="/en/legal.html">Legal notice</a></li></ul></nav>
-<p>Sabran · <a href="mailto:contact@sabran.app">contact@sabran.app</a></p>
+<div class="about"><a class="brand" href="/en/"><span class="tile"><svg viewBox="90 54 844 844" aria-hidden="true" focusable="false"><use href="/assets/logo.svg?v=3#icone" width="1024" height="1024"/></svg></span>Sabran</a>
+<p>What you plant today grows with time.</p>
+<p><a href="mailto:contact@sabran.app">contact@sabran.app</a></p></div>
+<div><h2>The app</h2><ul><li><a href="/en/">Home</a></li><li><a href="/en/whats-new.html">What’s new</a></li><li><a href="/en/faq.html">FAQ</a></li></ul></div>
+<div><h2>Help</h2><ul><li><a href="/en/contact.html">Contact</a></li><li><a href="/en/delete-account.html" aria-current="page">Delete my account</a></li></ul></div>
+<div><h2>Legal</h2><ul><li><a href="/en/privacy.html">Privacy</a></li><li><a href="/en/terms.html">Terms</a></li><li><a href="/en/legal.html">Legal notice</a></li></ul></div>
 </div></footer>
 </body>
 </html>
