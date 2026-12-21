@@ -10,19 +10,28 @@
 <link rel="alternate" hreflang="en" href="https://sabran.app/en/">
 <link rel="alternate" hreflang="x-default" href="https://sabran.app/">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5efe0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1c171f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sabran">
+<meta property="og:title" content="Sabran : prière, Coran et dhikr">
+<meta property="og:description" content="Heures de prière, Qibla, Coran et dhikr. Un plan à ton rythme.">
+<meta property="og:url" content="https://sabran.app/">
+<meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/theme.css">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/home.css">
 <link rel="preload" href="/assets/fonts/bricolage-semibold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/fonts/amiri-sabran.woff" as="font" type="font/woff" crossorigin>
 <script src="/assets/theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="/">Sabran</a>
-<nav aria-label="Navigation principale"><ul><li><a href="/" aria-current="page">Accueil</a></li><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/privacy.html">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
-<div class="header-tools"><p class="lang" aria-label="Langue"><span lang="fr">Français</span> <a href="/en/" hreflang="en" lang="en">English</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
+<nav aria-label="Navigation principale"><ul><li><a href="/" aria-current="page">Accueil</a></li><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
+<div class="header-tools"><p class="lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true">Français</span> <a href="/en/" hreflang="en" lang="en">English</a></p><button type="button" class="theme-toggle" aria-pressed="false" aria-label="Thème sombre" title="Thème sombre" hidden><svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg></button></div>
 </div></header>
 <main id="contenu" class="home">
 
@@ -34,8 +43,8 @@
 <p class="tagline">Ce que tu plantes aujourd’hui grandit avec le temps.</p>
 <p class="lead">Heures de prière, Qibla, Coran et dhikr. Un plan à ton rythme, pour tenir une pratique régulière que tu choisis.</p>
 <div class="actions">
-<span class="pill pill-dark" aria-disabled="true">Bientôt sur Google Play</span>
-<a class="pill pill-line" href="#contenu-app">Découvrir l’app</a>
+<a class="pill pill-dark" href="#contenu-app">Découvrir l’app</a>
+<p class="soon">Bientôt sur Google Play</p>
 </div>
 </div>
 <div class="hero-visual">
@@ -117,8 +126,8 @@
 </div>
 </section>
 
-<section aria-label="Aperçu des écrans">
-<div class="gallery">
+<section>
+<div class="gallery" role="region" tabindex="0" aria-label="Aperçu des écrans, à faire défiler">
 <figure><img class="shot" src="/assets/img/prieres.webp" width="540" height="960" loading="lazy" alt=""><figcaption>Prières<span>Les heures de ta ville</span></figcaption></figure>
 <figure><img class="shot" src="/assets/img/coran.webp" width="540" height="960" loading="lazy" alt=""><figcaption>Coran<span>Lire et écouter</span></figcaption></figure>
 <figure><img class="shot" src="/assets/img/doua.webp" width="540" height="960" loading="lazy" alt=""><figcaption>Dou’a<span>Avec leur source</span></figcaption></figure>
@@ -150,14 +159,14 @@
 <div class="wrap">
 <p class="sabr" lang="ar" dir="rtl">صَبرًا</p>
 <p class="muted">Sabran est un outil, pas une source de fatwa : pour une question de religion, adresse-toi à une personne de science.</p>
-<div class="actions" style="justify-content:center"><span class="pill pill-dark" aria-disabled="true">Bientôt sur Google Play</span></div>
+<p class="soon">Bientôt sur Google Play</p>
 </div>
 </section>
 
 </main>
 <footer class="site-footer"><div class="wrap">
-<ul><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/privacy.html">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/legal.html">Mentions légales</a></li></ul>
-<p>Sabran · contact@sabran.app</p>
+<nav aria-label="Pied de page"><ul><li><a href="/nouveautes.html">Nouveautés</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/privacy.html">Confidentialité</a></li><li><a href="/terms.html">Conditions</a></li><li><a href="/delete-account.html">Supprimer mon compte</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/legal.html">Mentions légales</a></li></ul></nav>
+<p>Sabran · <a href="mailto:contact@sabran.app">contact@sabran.app</a></p>
 </div></footer>
 </body>
 </html>
