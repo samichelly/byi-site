@@ -10,6 +10,8 @@
 @font-face { font-family: "Manrope"; font-weight: 600; font-display: swap; src: url("/assets/fonts/manrope-semibold.woff2") format("woff2"); }
 @font-face { font-family: "Manrope"; font-weight: 700; font-display: swap; src: url("/assets/fonts/manrope-bold.woff2") format("woff2"); }
 
+@font-face { font-family: "Amiri Sabran"; font-weight: 400; font-display: swap; src: url("/assets/fonts/amiri-sabran.woff2") format("woff2"); }
+
 /* ---------- 1. Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--header-offset); }
@@ -144,7 +146,10 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .hero .wrap { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--space-5); align-items: center; }
 .app-id { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 var(--space-4); font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1; }
-.app-id .tile { width: 5.25rem; height: 5.25rem; }
+.app-id p { display: grid; justify-items: center; margin: 0; }
+/* Le nom arabe sous le latin, presque aussi large que lui */
+.app-id .sabr { font-family: "Amiri Sabran", serif; font-weight: 400; font-size: 1.95em; line-height: 1.42; margin: 0.17em 0 -0.34em; letter-spacing: 0; color: var(--color-accent); }
+.app-id .tile { width: 7.5rem; height: 7.5rem; }
 .hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.4rem); margin: 0 0 var(--space-4); }
 .hero .lead { max-width: 33rem; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-4); align-items: center; margin-top: var(--space-5); }
@@ -210,7 +215,7 @@ a:hover { text-decoration-thickness: 2px; }
   .hero-visual { margin-top: var(--space-3); justify-content: flex-start; }
   .hero-visual .phone { width: min(17rem, 68%); margin-left: 22%; }
   .hero-visual .bloom { right: auto; left: 0; top: 1rem; width: 32%; max-width: 9rem; }
-  .app-id .tile { width: 4.5rem; height: 4.5rem; }
+  .app-id .tile { width: 6.25rem; height: 6.25rem; }
   .moments { gap: var(--space-5); }
   .moments .phone { order: 2; }
   .promise ul { grid-template-columns: 1fr; }
