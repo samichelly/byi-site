@@ -64,8 +64,8 @@
 <h2 id="ton-accord">Ton accord</h2>
 <p>Ton suivi dit ta pratique religieuse, et les jours d'indisposition sont une donnée de santé. La loi les range parmi les données sensibles (RGPD, art. 9). Nous ne les gardons sur nos serveurs qu'avec ton consentement explicite.</p>
 <ul>
-<li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu coches une case, non cochée au départ. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
-<li><strong>Si tu refuses</strong> : rien n'est envoyé et ton plan n'est pas enregistré.</li>
+<li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu touches « Valider mon plan ». Une phrase, juste au-dessus du bouton, dit que ce geste vaut accord. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
+<li><strong>Si tu refuses</strong> : ne valide pas ton plan. Rien n'est envoyé et ton plan n'est pas enregistré.</li>
 <li><strong>Session perdue sans accord</strong> : si ta session est perdue alors qu'aucun accord n'est en vigueur, l'application efface les données de l'appareil, puis revient à l'accueil. Même chose si tu refuses l'accord qu'elle te redemande sur un compte plus ancien.</li>
 <li><strong>Ce que garde l'accord</strong> : il est daté, lié à la version du texte que tu as lu, et gardé sur ton téléphone.</li>
 <li><strong>Le retirer</strong> : à tout moment, dans Profil › Compte. Tes données sont alors supprimées de nos serveurs et de ce téléphone, comme pour une suppression de compte.</li>
@@ -103,7 +103,7 @@
 <p>Quand tu écoutes le Coran ou que tu télécharges une traduction, l'application demande le fichier à everyayah.com ou à GitHub. Ces services voient ton adresse IP et le fichier demandé, jamais ton compte ni ton nom.</p>
 
 <h2 id="suivi-des-plantages">Suivi des plantages</h2>
-<p>Pour savoir quand l'application plante, nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont envoyés dès le lancement, avant ton accord, parce qu'ils ne contiennent aucune donnée de pratique.</p>
+<p>Pour savoir quand l'application plante ou qu'une fonction échoue (par exemple une position introuvable), nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont facultatifs. Dans la version de Google Play, ils sont éteints tant que tu ne coches pas la case qui les propose, sur la page de ton plan ou dans Profil › Application. Dans les versions de bêta distribuées hors de Google Play, ils sont envoyés tant que tu ne les désactives pas, et l'application te le dit. Les refuser ne bloque rien.</p>
 <p>Sentry ne conserve pas les adresses IP : ce réglage a été activé le 14 décembre 2026.</p>
 <p><strong>Identifiant de l'appareil.</strong> Le composant Android de Sentry peut joindre à un rapport de plantage un identifiant d'installation aléatoire, créé sur ton téléphone. Il n'est lié ni à ton compte ni à toi. Nous n'avons pas pu vérifier sur un appareil s'il est bien joint : par prudence, nous le déclarons.</p>
 <p>Ces rapports ne sont pas liés à ton compte : supprimer ton compte ne les efface pas. Sentry les garde pour une durée limitée, qu'il fixe lui-même.</p>
