@@ -39,7 +39,7 @@
 <div class="page-head"><div class="wrap">
 <p class="eyebrow">Légal</p>
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : 14 décembre 2026</p>
+<p class="updated">Dernière mise à jour : 30 décembre 2026</p>
 </div></div>
 <div class="wrap page-body with-toc">
 <details class="toc"><summary>Sommaire</summary><ol><li><a href="#en-bref">En bref</a></li><li><a href="#qui-peut-utiliser-sabran">Qui peut utiliser Sabran</a></li><li><a href="#session-invitee">Session invitée</a></li><li><a href="#ton-accord">Ton accord</a></li><li><a href="#donnees-enregistrees-sur-nos-serveurs">Données enregistrées sur nos serveurs</a></li><li><a href="#donnees-gardees-sur-ton-telephone-seulement">Données gardées sur ton téléphone seulement</a></li><li><a href="#sauvegarde-automatique-d-android">Sauvegarde automatique d'Android</a></li><li><a href="#position">Position</a></li><li><a href="#audio-du-coran">Audio du Coran</a></li><li><a href="#suivi-des-plantages">Suivi des plantages</a></li><li><a href="#mesure-anonyme-facultative">Mesure anonyme facultative</a></li><li><a href="#ce-que-nous-n-utilisons-pas">Ce que nous n'utilisons pas</a></li><li><a href="#hebergement">Hébergement</a></li><li><a href="#conservation-et-suppression">Conservation et suppression</a></li><li><a href="#tes-droits">Tes droits</a></li><li><a href="#ce-site">Ce site</a></li><li><a href="#modifications">Modifications</a></li></ol></details>
@@ -64,8 +64,8 @@
 <h2 id="ton-accord">Ton accord</h2>
 <p>Ton suivi dit ta pratique religieuse, et les jours d'indisposition sont une donnée de santé. La loi les range parmi les données sensibles (RGPD, art. 9). Nous ne les gardons sur nos serveurs qu'avec ton consentement explicite.</p>
 <ul>
-<li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu coches une case, non cochée au départ. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
-<li><strong>Si tu refuses</strong> : rien n'est envoyé et ton plan n'est pas enregistré.</li>
+<li><strong>Où et quand</strong> : à la fin de l'accueil, sur la page de ton plan, tu touches « Valider mon plan ». Une phrase, juste au-dessus du bouton, dit que ce geste vaut accord. Avant cela, rien n'est envoyé : ce que tu saisis reste sur ton téléphone.</li>
+<li><strong>Si tu refuses</strong> : ne valide pas ton plan. Rien n'est envoyé et ton plan n'est pas enregistré.</li>
 <li><strong>Session perdue sans accord</strong> : si ta session est perdue alors qu'aucun accord n'est en vigueur, l'application efface les données de l'appareil, puis revient à l'accueil. Même chose si tu refuses l'accord qu'elle te redemande sur un compte plus ancien.</li>
 <li><strong>Ce que garde l'accord</strong> : il est daté, lié à la version du texte que tu as lu, et gardé sur ton téléphone.</li>
 <li><strong>Le retirer</strong> : à tout moment, dans Profil › Compte. Tes données sont alors supprimées de nos serveurs et de ce téléphone, comme pour une suppression de compte.</li>
@@ -100,16 +100,16 @@
 <p>Le nom de la ville est obtenu avec le service de géocodage fourni par Android. Nous ne contrôlons pas ce service.</p>
 
 <h2 id="audio-du-coran">Audio du Coran</h2>
-<p>Quand tu écoutes une récitation en ligne, ton téléphone télécharge l'audio depuis des services tiers : everyayah.com et Quran.Foundation (pour cette dernière, la demande passe par notre fonction Supabase, qui ne reçoit que le numéro de sourate et le récitant choisi). Ces services voient l'adresse IP de ton téléphone.</p>
+<p>Quand tu écoutes le Coran ou que tu télécharges une traduction, l'application demande le fichier à everyayah.com ou à GitHub. Ces services voient ton adresse IP et le fichier demandé, jamais ton compte ni ton nom.</p>
 
 <h2 id="suivi-des-plantages">Suivi des plantages</h2>
-<p>Pour savoir quand l'application plante, nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont envoyés dès le lancement, avant ton accord, parce qu'ils ne contiennent aucune donnée de pratique.</p>
+<p>Pour savoir quand l'application plante ou qu'une fonction échoue (par exemple une position introuvable), nous utilisons Sentry, hébergé en Europe (de.sentry.io), qui travaille pour notre compte. Il ne reçoit que les erreurs : le type d'erreur, la version de l'application, le modèle et la version d'Android. Les rapports partent sans ton nom, sans ton compte, sans ton lieu et sans ce que tu écris. Ils sont facultatifs. Dans la version publique de Google Play, ils sont éteints tant que tu ne coches pas la case qui les propose, sur la page de ton plan ou dans Profil › À propos. Dans les versions de test, dont le test fermé de Google Play, ils sont envoyés tant que tu ne les désactives pas, et l'application te le dit. Les refuser ne bloque rien.</p>
 <p>Sentry ne conserve pas les adresses IP : ce réglage a été activé le 14 décembre 2026.</p>
 <p><strong>Identifiant de l'appareil.</strong> Le composant Android de Sentry peut joindre à un rapport de plantage un identifiant d'installation aléatoire, créé sur ton téléphone. Il n'est lié ni à ton compte ni à toi. Nous n'avons pas pu vérifier sur un appareil s'il est bien joint : par prudence, nous le déclarons.</p>
 <p>Ces rapports ne sont pas liés à ton compte : supprimer ton compte ne les efface pas. Sentry les garde pour une durée limitée, qu'il fixe lui-même.</p>
 
 <h2 id="mesure-anonyme-facultative">Mesure anonyme facultative</h2>
-<p>Elle est éteinte par défaut. Tu peux l'activer dans Profil › Application. Dans ce cas, l'application envoie au plus trois repères (premier lancement, puis entre le 7<sup>e</sup> et le 13<sup>e</sup> jour, puis entre le 30<sup>e</sup> et le 44<sup>e</sup> jour) pour savoir combien de personnes reviennent.</p>
+<p>Elle est éteinte par défaut. Tu peux l'activer dans Profil › À propos. Dans ce cas, l'application envoie au plus trois repères (premier lancement, puis entre le 7<sup>e</sup> et le 13<sup>e</sup> jour, puis entre le 30<sup>e</sup> et le 44<sup>e</sup> jour) pour savoir combien de personnes reviennent.</p>
 <p>Chaque envoi contient un code aléatoire créé sur ton téléphone, la semaine du premier lancement, le repère, la version de l'application et le jour de réception. Rien sur ta pratique, ta langue ou ton lieu. Le code n'est lié ni à ta session ni à tes données. Supabase voit ton adresse IP lors de l'envoi, mais elle n'est pas conservée dans cette table.</p>
 <p>Ces repères sont supprimés 13 mois après leur réception. Ce délai ne concerne qu'eux : il est différent des 12 mois d'inactivité d'un compte invité (voir plus bas), parce que ces repères ne sont liés à aucun compte.</p>
 <p>Base légale : ton consentement. Tu peux éteindre la mesure à tout moment : l'envoi s'arrête et le code est effacé de ton téléphone. Un code déjà envoyé ne peut plus être rattaché à toi.</p>
